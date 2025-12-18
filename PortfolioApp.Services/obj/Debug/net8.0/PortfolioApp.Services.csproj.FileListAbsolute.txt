@@ -1,0 +1,12 @@
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\bin\Debug\net8.0\PortfolioApp.Services.deps.json
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\bin\Debug\net8.0\PortfolioApp.Services.dll
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\bin\Debug\net8.0\PortfolioApp.Services.pdb
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\PortfolioApp.Services.csproj.AssemblyReference.cache
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\PortfolioApp.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\PortfolioApp.Services.AssemblyInfoInputs.cache
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\PortfolioApp.Services.AssemblyInfo.cs
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\PortfolioApp.Services.csproj.CoreCompileInputs.cache
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\PortfolioApp.Services.dll
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\refint\PortfolioApp.Services.dll
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\PortfolioApp.Services.pdb
+C:\Users\user1\Documents\תכנות שנה ב\practicode\PortfolioApp\PortfolioApp.Services\obj\Debug\net8.0\ref\PortfolioApp.Services.dll
